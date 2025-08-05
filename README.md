@@ -109,7 +109,7 @@ project_root/
 
 1. **Clone the repository:**
 ```bash
-git clone <repository-url>
+git clone https://github.com/Pradeesh1108/rnn-sentiment-analysis.git
 cd rnn-model
 ```
 
